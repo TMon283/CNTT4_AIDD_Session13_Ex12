@@ -4,8 +4,9 @@
 
 | Lần | Lời giao (chép nguyên văn) | Agent trả về gì | Bạn kiểm thế nào |
 |---|---|---|---|
-| 1 | Lời giao 1, chép ở dưới bảng | Áp diff trên nhánh `refactor-nam`; script so sánh hai bản; 5 test mới; bản refactor làm lại; `answers.md` và `evidence/` | Agent đã chạy: `npm test` 32/32 (`evidence/07`), so bản gốc với bản làm lại 0/6 chỗ khác (`evidence/08`). Tôi tự kiểm: (chưa điền) |
-| 2 | Lời giao 2, chép ở dưới bảng. Agent ở lần 1 giao cho một agent mới, không thấy hội thoại trước | Kết luận diff không giữ nguyên hành vi: 4 thay đổi, 6 tình huống, kèm số dòng và yêu cầu thử. Chỉ đọc code, chưa chạy | Agent lần 1 gửi yêu cầu thật vào hai bản: cả 6 tình huống đều khác đúng như dự kiến (`evidence/03`). Tôi tự kiểm: (chưa điền) |
+| 1 | Lời giao 1, chép ở dưới bảng | Áp diff trên nhánh `refactor-nam`; script so sánh hai bản; 5 test mới; bản refactor làm lại; `answers.md` và `evidence/` | Agent đã chạy: `npm test` 32/32 (`evidence/07`), so bản gốc với bản làm lại 0/6 chỗ khác (`evidence/08`). Tôi nhờ agent chạy lại trên bản clone mới (lần 3): kết quả như cũ |
+| 2 | Lời giao 2, chép ở dưới bảng. Agent ở lần 1 giao cho một agent mới, không thấy hội thoại trước | Kết luận diff không giữ nguyên hành vi: 4 thay đổi, 6 tình huống, kèm số dòng và yêu cầu thử. Chỉ đọc code, chưa chạy | Agent lần 1 gửi yêu cầu thật vào hai bản: cả 6 tình huống đều khác đúng như dự kiến (`evidence/03`). Chạy lại ở lần 3 vẫn khác 6/6 |
+| 3 | "làm nốt phần 1. giúp tôi" (phần 1 là điền hai ô kiểm còn trống trong bảng này) | Clone repo ra thư mục mới, chạy lại test và script so sánh, điền hai ô trên | Kết quả chạy lệnh ở `evidence/09`: 32/32 test qua; bản gốc với diff của Nam khác 6/6; bản gốc với bản làm lại khác 0/6. Phần kiểm này do agent chạy |
 
 ### Lời giao 1
 
